@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatores Humanos em IHC - Apresentação Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Menu Lateral de Navegação -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="#" data-slide="0">Abertura</a></li>
+            <li><a href="#" data-slide="1">Quebra-Gelo</a></li>
+            <li><a href="#" data-slide="2">Cognição</a></li>
+            <li><a href="#" data-slide="3">Percepção</a></li>
+            <li><a href="#" data-slide="4">Memória</a></li>
+            <li><a href="#" data-slide="5">Exemplos Práticos</a></li>
+            <li><a href="#" data-slide="6">Atividade Prática</a></li>
+            <li><a href="#" data-slide="7">Reflexão</a></li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <div class="presentation-container">
+            
+            <!-- Slide 0: Abertura -->
+            <section class="slide active" data-slide="0">
+                <div class="slide-content">
+                    <h1>Fatores Humanos em IHC</h1>
+                    <h2>Cognição, Percepção e Memória aplicados ao Design de Interfaces</h2>
+                    
+                    <div class="objectives-section">
+                        <h3>Objetivos de Aprendizagem</h3>
+                        <p>Ao final desta aula, o aluno será capaz de:</p>
+                        <ul class="objectives-list">
+                            <li>Compreender como a cognição, percepção e memória humanas impactam o design de interfaces</li>
+                            <li>Identificar e analisar interfaces que ignoram as limitações humanas, causando erros e frustração</li>
+                            <li>Aplicar os conceitos de fatores humanos para aprimorar a usabilidade de sistemas</li>
+                            <li>Começar a pensar de forma empática sobre o usuário-alvo de seus projetos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagram-container">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/56133511-3336-45a1-9984-794aa0ad496d.png" 
+                             alt="Diagrama dos fatores humanos: cognição, percepção e memória" 
+                             class="diagram-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 1: Quebra-Gelo -->
+            <section class="slide" data-slide="1">
+                <div class="slide-content">
+                    <h1>Atividade: "Onde está o Botão?"</h1>
+                    
+                    <div class="activity-instruction">
+                        <p><strong>Instrução:</strong> Observe estas interfaces e identifique qual tarefa cada uma foi projetada para realizar e por que são difíceis de usar.</p>
+                    </div>
+
+                    <div class="interfaces-grid">
+                        <div class="interface-example">
+                            <h4>Caixa Eletrônico Antigo</h4>
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1755346306/pplx_project_search_images/d514a0b4a1c86ac513dbd0862301c2f80b554ee5.png" 
+                                 alt="Interface confusa de caixa eletrônico antigo" 
+                                 class="interface-img">
+                            <button class="btn btn--secondary reveal-btn" data-target="atm-problems">Analisar Problemas</button>
+                            <div class="problems-list hidden" id="atm-problems">
+                                <ul>
+                                    <li>Muitas opções confusas na tela</li>
+                                    <li>Texto pequeno e difícil de ler</li>
+                                    <li>Layout desorganizado</li>
+                                    <li>Feedback inadequado para o usuário</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="interface-example">
+                            <h4>Microondas Complexo</h4>
+                            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/5dafbe29-10f1-4919-b386-5d58db7913ef.png" 
+                                 alt="Interface confusa de microondas com muitos botões" 
+                                 class="interface-img">
+                            <button class="btn btn--secondary reveal-btn" data-target="microwave-problems">Analisar Problemas</button>
+                            <div class="problems-list hidden" id="microwave-problems">
+                                <ul>
+                                    <li>Excesso de botões similares</li>
+                                    <li>Falta de hierarquia visual</li>
+                                    <li>Símbolos confusos</li>
+                                    <li>Operações complexas para tarefas simples</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="discussion-section">
+                        <button class="btn btn--primary reveal-btn" data-target="discussion-questions">Discussão em Grupo</button>
+                        <div class="discussion-questions hidden" id="discussion-questions">
+                            <h3>Perguntas para Reflexão:</h3>
+                            <ul>
+                                <li>O que faz com que seja tão difícil usar estas interfaces?</li>
+                                <li>O que a pessoa que as projetou não considerou?</li>
+                                <li>Quais limitações humanas foram ignoradas?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 2: Cognição -->
+            <section class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1>Cognição</h1>
+                    
+                    <div class="concept-definition">
+                        <p><strong>Definição:</strong> Como o cérebro processa informações. Refere-se ao esforço mental necessário para usar um sistema.</p>
+                    </div>
+
+                    <div class="cognitive-load-section">
+                        <h3>Carga Cognitiva</h3>
+                        <p>Quantidade de esforço mental necessário para processar informações em uma tarefa.</p>
+                        
+                        <div class="load-types">
+                            <div class="load-type">
+                                <h4>Tipos de Carga Cognitiva:</h4>
+                                <ul>
+                                    <li><strong>Intrínseca:</strong> Dificuldade natural da tarefa</li>
+                                    <li><strong>Extrínseca:</strong> Imposta pelo design inadequado</li>
+                                    <li><strong>Relevante:</strong> Necessária para aprendizagem</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="examples-section">
+                        <h3>Exemplos Práticos</h3>
+                        <div class="examples-grid">
+                            <div class="example good-example">
+                                <h4>✅ Baixa Carga Cognitiva</h4>
+                                <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/31291efe-2969-4664-8725-869981b097d9.png" 
+                                     alt="Google homepage - interface simples" 
+                                     class="example-img">
+                                <p><strong>Google:</strong> Interface simples, foco na busca, elementos essenciais apenas.</p>
+                            </div>
+                            
+                            <div class="example bad-example">
+                                <h4>❌ Alta Carga Cognitiva</h4>
+                                <img src="https://pplx-res.cloudinary.com/image/upload/v1755346306/pplx_project_search_images/0118fe0508e9ec5467073393dd1e103083f5dd5f.png" 
+                                     alt="Software complexo" 
+                                     class="example-img">
+                                <p><strong>Softwares Complexos:</strong> Muitas opções, fluxos confusos, interface sobrecarregada.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn--primary reveal-btn" data-target="cognition-principles">Princípios para Reduzir Carga Cognitiva</button>
+                    <div class="principles-list hidden" id="cognition-principles">
+                        <ul>
+                            <li>Simplificar interfaces removendo elementos desnecessários</li>
+                            <li>Dividir tarefas complexas em etapas menores</li>
+                            <li>Fornecer feedback claro e imediato</li>
+                            <li>Usar padrões familiares e convenções estabelecidas</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: Percepção -->
+            <section class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1>Percepção</h1>
+                    
+                    <div class="concept-definition">
+                        <p><strong>Definição:</strong> Como vemos e interpretamos o mundo visual. Elementos como cor, contraste, tamanho e posição afetam como usuários visualizam interfaces.</p>
+                    </div>
+
+                    <div class="perception-factors">
+                        <h3>Fatores que Afetam a Percepção</h3>
+                        <div class="factors-grid">
+                            <div class="factor">
+                                <h4>Contraste</h4>
+                                <p>Diferença entre cores para facilitar leitura</p>
+                            </div>
+                            <div class="factor">
+                                <h4>Cor</h4>
+                                <p>Comunicação através de códigos de cores</p>
+                            </div>
+                            <div class="factor">
+                                <h4>Tamanho</h4>
+                                <p>Hierarquia visual através de dimensões</p>
+                            </div>
+                            <div class="factor">
+                                <h4>Posicionamento</h4>
+                                <p>Layout e organização espacial</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="examples-section">
+                        <h3>Exemplos de Percepção</h3>
+                        <div class="perception-examples">
+                            <div class="example bad-example">
+                                <h4>❌ Má Percepção</h4>
+                                <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/b9079d10-3e0d-434e-99b5-e7bef128b6bc.png" 
+                                     alt="Interface com contraste ruim" 
+                                     class="example-img">
+                                <p>Contraste insuficiente dificulta a leitura e navegação</p>
+                            </div>
+                            
+                            <div class="example good-example">
+                                <h4>✅ Boa Percepção</h4>
+                                <img src="https://pplx-res.cloudinary.com/image/upload/v1754704144/pplx_project_search_images/13d6a7c4b0895957a6e20db4f536ce819568c389.png" 
+                                     alt="Contraste adequado em botões" 
+                                     class="example-img">
+                                <p>Contraste adequado melhora usabilidade e acessibilidade</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn--primary reveal-btn" data-target="perception-practices">Boas Práticas de Percepção</button>
+                    <div class="practices-list hidden" id="perception-practices">
+                        <ul>
+                            <li>Usar alto contraste entre texto e fundo</li>
+                            <li>Manter consistência nas cores do sistema</li>
+                            <li>Criar hierarquia visual clara</li>
+                            <li>Agrupar elementos relacionados logicamente</li>
+                            <li>Considerar acessibilidade para daltonismo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: Memória -->
+            <section class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1>Memória</h1>
+                    
+                    <div class="concept-definition">
+                        <p><strong>Definição:</strong> Como armazenamos e recuperamos informações. A diferença entre memória de curto e longo prazo é fundamental para o design.</p>
+                    </div>
+
+                    <div class="memory-types">
+                        <h3>Tipos de Memória</h3>
+                        <div class="memory-grid">
+                            <div class="memory-type">
+                                <h4>Memória de Curto Prazo</h4>
+                                <ul>
+                                    <li>Limitada: cerca de 7±2 itens</li>
+                                    <li>Temporária: segundos ou minutos</li>
+                                    <li>Facilmente sobrecarregada</li>
+                                </ul>
+                            </div>
+                            <div class="memory-type">
+                                <h4>Memória de Longo Prazo</h4>
+                                <ul>
+                                    <li>Capacidade muito maior</li>
+                                    <li>Armazenamento permanente</li>
+                                    <li>Baseada em padrões e associações</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="key-principle">
+                        <h3>Princípio Fundamental</h3>
+                        <div class="principle-highlight">
+                            <h4>"Reconhecer em vez de Recordar"</h4>
+                            <p>É mais fácil reconhecer algo que já vimos do que lembrar de informações de memória.</p>
+                        </div>
+                    </div>
+
+                    <div class="examples-section">
+                        <h3>Exemplos Práticos</h3>
+                        <div class="memory-examples">
+                            <div class="example good-example">
+                                <h4>✅ Reconhecimento</h4>
+                                <ul>
+                                    <li>Menus visíveis</li>
+                                    <li>Ícones familiares</li>
+                                    <li>Opções sempre à vista</li>
+                                    <li>Breadcrumbs de navegação</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="example bad-example">
+                                <h4>❌ Recordação</h4>
+                                <ul>
+                                    <li>Comandos de teclado complexos</li>
+                                    <li>Senhas longas sem padrão</li>
+                                    <li>Sequências de passos memorizadas</li>
+                                    <li>Códigos numéricos arbitrários</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: Exemplos Práticos -->
+            <section class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1>Exemplos Práticos</h1>
+                    
+                    <div class="examples-gallery">
+                        <div class="example-item">
+                            <h3>Formulário de E-commerce Inadequado</h3>
+                            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/bc64f933-4cd7-41d8-ac87-9d6a6df857dc.png" 
+                                 alt="Formulário de e-commerce com design inadequado" 
+                                 class="gallery-img">
+                            <button class="btn btn--secondary reveal-btn" data-target="ecommerce-analysis">Ver Análise</button>
+                            <div class="analysis hidden" id="ecommerce-analysis">
+                                <h4>Problemas Identificados:</h4>
+                                <ul>
+                                    <li><strong>Cognição:</strong> Muitos campos obrigatórios aumentam carga cognitiva</li>
+                                    <li><strong>Percepção:</strong> Design cluttered, falta hierarquia visual</li>
+                                    <li><strong>Memória:</strong> Validação confusa exige memorização de regras</li>
+                                </ul>
+                                <p><strong>Impacto:</strong> Abandono do carrinho, perda de vendas</p>
+                            </div>
+                        </div>
+
+                        <div class="example-item">
+                            <h3>Formulário TSA - Problemas de Usabilidade</h3>
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1755346306/pplx_project_search_images/64029d85c47c07783d4e3542d0f2f109cf842a4d.png" 
+                                 alt="Formulário TSA com problemas de usabilidade" 
+                                 class="gallery-img">
+                            <button class="btn btn--secondary reveal-btn" data-target="tsa-analysis">Ver Análise</button>
+                            <div class="analysis hidden" id="tsa-analysis">
+                                <h4>Problemas Identificados:</h4>
+                                <ul>
+                                    <li><strong>Cognição:</strong> Layout confuso, sem foco claro</li>
+                                    <li><strong>Percepção:</strong> Design datado, hierarquia pobre</li>
+                                    <li><strong>Memória:</strong> Falta de feedback imediato</li>
+                                </ul>
+                                <p><strong>Impacto:</strong> Usuários ficam perdidos, cometem erros</p>
+                            </div>
+                        </div>
+
+                        <div class="example-item">
+                            <h3>Interface Antiga - Janela de Erro</h3>
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1755346306/pplx_project_search_images/1492c07bac03681277d2e1313a6a7043db156f6f.png" 
+                                 alt="Interface antiga com mensagem de erro confusa" 
+                                 class="gallery-img">
+                            <button class="btn btn--secondary reveal-btn" data-target="error-analysis">Ver Análise</button>
+                            <div class="analysis hidden" id="error-analysis">
+                                <h4>Problemas Identificados:</h4>
+                                <ul>
+                                    <li><strong>Cognição:</strong> Mensagem vazia não ajuda usuário</li>
+                                    <li><strong>Percepção:</strong> Interface genérica e pouco informativa</li>
+                                    <li><strong>Memória:</strong> Usuário precisa lembrar o que fez para causar erro</li>
+                                </ul>
+                                <p><strong>Impacto:</strong> Frustração, perda de trabalho, abandono</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Atividade Prática -->
+            <section class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1>Atividade Prática em Grupo</h1>
+                    
+                    <div class="activity-header">
+                        <h2>Análise Crítica de Sistema de Negócio</h2>
+                        <p>Trabalhem em grupos para analisar um sistema real e identificar problemas de usabilidade.</p>
+                    </div>
+
+                    <div class="instructions-section">
+                        <h3>Instruções da Atividade</h3>
+                        <div class="instructions-list">
+                            <ol>
+                                <li>Analisem um sistema real (ex: controle de estoque, CRM, sistema acadêmico)</li>
+                                <li>Identifiquem uma tarefa comum que usuários precisam realizar</li>
+                                <li>Mapeiem problemas baseados em cognição, percepção e memória</li>
+                                <li>Proponham melhorias preliminares para os problemas identificados</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="example-case">
+                        <h3>Exemplo de Caso: Sistema de E-commerce</h3>
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6d836f1d-41a9-44c6-8339-267ea067ffeb.png" 
+                             alt="Exemplo de site e-commerce com design inadequado" 
+                             class="case-img">
+                        <p><strong>Tarefa:</strong> "Incluir novo produto no catálogo"</p>
+                    </div>
+
+                    <button class="btn btn--primary reveal-btn" data-target="guiding-questions">Ver Perguntas Orientadoras</button>
+                    <div class="guiding-questions hidden" id="guiding-questions">
+                        <h3>Perguntas Orientadoras</h3>
+                        <div class="questions-grid">
+                            <div class="question-category">
+                                <h4>Cognição</h4>
+                                <p>Onde o sistema está falhando em termos de cognição (carga mental excessiva)?</p>
+                            </div>
+                            <div class="question-category">
+                                <h4>Percepção</h4>
+                                <p>Quais problemas de percepção visual você identifica?</p>
+                            </div>
+                            <div class="question-category">
+                                <h4>Memória</h4>
+                                <p>O sistema exige muito da memória do usuário ou facilita o reconhecimento?</p>
+                            </div>
+                            <div class="question-category">
+                                <h4>Impacto</h4>
+                                <p>Como essas falhas impactam a experiência do usuário?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="time-indicator">
+                        <p><strong>Tempo sugerido:</strong> 20-25 minutos para análise em grupo</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Reflexão e Fechamento -->
+            <section class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1>Fechamento e Reflexão</h1>
+                    
+                    <div class="summary-section">
+                        <h2>Resumo dos Conceitos Principais</h2>
+                        <div class="concepts-summary">
+                            <div class="concept-card">
+                                <h3>Cognição</h3>
+                                <p>Reduzir carga cognitiva através de design simples e intuitivo</p>
+                            </div>
+                            <div class="concept-card">
+                                <h3>Percepção</h3>
+                                <p>Facilitar interpretação visual com contraste e hierarquia adequados</p>
+                            </div>
+                            <div class="concept-card">
+                                <h3>Memória</h3>
+                                <p>Priorizar reconhecimento sobre recordação em todas as interações</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="key-takeaways">
+                        <h2>Principais Aprendizados</h2>
+                        <ul class="takeaways-list">
+                            <li>IHC não é apenas sobre interfaces, mas sobre <strong>empatia</strong> e resolver problemas reais</li>
+                            <li>Sempre considere as <strong>limitações humanas</strong> no processo de design</li>
+                            <li>Pequenos detalhes podem causar <strong>grandes impactos</strong> na experiência do usuário</li>
+                            <li>O usuário nunca é o problema - o problema está no design</li>
+                        </ul>
+                    </div>
+
+                    <div class="next-steps">
+                        <h2>Próximos Passos</h2>
+                        <p>Na próxima aula, veremos como estes conceitos de fatores humanos se traduzem em <strong>princípios concretos de design</strong> e metodologias práticas para criar interfaces mais usáveis.</p>
+                    </div>
+
+                    <div class="sharing-section">
+                        <button class="btn btn--primary reveal-btn" data-target="sharing-space">Compartilhar Descobertas dos Grupos</button>
+                        <div class="sharing-space hidden" id="sharing-space">
+                            <h3>Espaço para Compartilhamento</h3>
+                            <p>Convidem 1-2 grupos para compartilharem suas principais descobertas da atividade prática.</p>
+                            <div class="sharing-prompts">
+                                <ul>
+                                    <li>Qual foi o principal problema identificado?</li>
+                                    <li>Como ele se relaciona com cognição, percepção ou memória?</li>
+                                    <li>Que solução vocês propuseram?</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Controles de Navegação -->
+        <div class="navigation-controls">
+            <button class="btn btn--outline nav-btn" id="prevBtn">← Anterior</button>
+            <span class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">8</span>
+            </span>
+            <button class="btn btn--outline nav-btn" id="nextBtn">Próximo →</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
